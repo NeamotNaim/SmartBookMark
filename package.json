@@ -1,0 +1,20 @@
+{
+  "name": "smart-bookmark",
+  "version": "1.0.0",
+  "description": "Smart bookmark search with typo tolerance and semantic intent matching",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node shared/__tests__/search-engine.test.js",
+    "test:integration": "node shared/__tests__/integration.test.mjs",
+    "dev:server": "cd server && node server.js",
+    "dev:web": "cd web && npm run dev",
+    "build:web": "cd web && npm run build",
+    "icons": "node extension/icons/make-icons.js",
+    "sync:shared": "node extension/sync-shared.js"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ]
+}

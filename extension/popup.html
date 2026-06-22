@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Bookmark Search</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup">
+      <header class="popup-header">
+        <div class="popup-brand">
+          <div class="popup-mark">SB</div>
+          <h1>Smart Search</h1>
+        </div>
+        <div class="popup-mode">
+          <button id="mode-general" class="mode-btn">Search</button>
+          <button id="mode-smart" class="mode-btn mode-btn-active">✨ Smart</button>
+        </div>
+      </header>
+
+      <div class="popup-input-wrap">
+        <span class="popup-icon">🔍</span>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search or describe…"
+          spellcheck="false"
+          autocomplete="off"
+        />
+        <button id="clear" class="popup-clear" aria-label="Clear">×</button>
+      </div>
+
+      <div id="hint" class="popup-hint">
+        Try <button class="example-chip" data-q="reactcompo">reactcompo</button> or
+        <button class="example-chip" data-q="ready made react component">ready made react component</button>
+      </div>
+
+      <div id="results" class="popup-results"></div>
+
+      <footer class="popup-footer">
+        <span id="count">—</span>
+        <a id="open-app" href="#" target="_blank">Open full manager →</a>
+      </footer>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
